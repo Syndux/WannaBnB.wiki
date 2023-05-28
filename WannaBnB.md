@@ -1,1 +1,1 @@
-Welcome to the WannaBnB wiki!
+Welcome to the AirBnB Clone, WannaBnB, wiki!
