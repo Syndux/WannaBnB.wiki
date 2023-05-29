@@ -1,1 +1,9 @@
-to be completed
+session: {
+   user: {
+     id,
+     firstName,
+     lastName,
+     email,
+     username
+   }
+}
