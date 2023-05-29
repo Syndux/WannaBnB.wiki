@@ -1,9 +1,9 @@
-`session: {
-   user: {
-     id,
-     firstName,
-     lastName,
-     email,
-     username
-   }
-}`
+> `session: {
+>    user: {
+>      id,
+>      firstName,
+>      lastName,
+>      email,
+>      username
+>    }
+> }`
