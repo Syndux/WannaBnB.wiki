@@ -1,4 +1,5 @@
-`session: {
+```
+session: {
    user: {
       id,
       firstName,
@@ -6,4 +7,4 @@
       email,
       username
    }
-}`
+}
